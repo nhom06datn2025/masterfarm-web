@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+deploy-static/
+server/data/inquiries.json
+.env
+.DS_Store
+Thumbs.db
